@@ -1,0 +1,10 @@
+train: D:/marine_debris_detection/Plastic-Waste-2/train/images
+val: D:/marine_debris_detection/Plastic-Waste-2/valid/images
+test: D:/marine_debris_detection/Plastic-Waste-2/test/images
+nc: 5
+names:
+- Card
+- Metal
+- Plastic Bags
+- Plastic Bottles
+- Plastic Other

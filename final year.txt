@@ -1,0 +1,15 @@
+pip install openai langchain spacy streamlit fastapi uvicorn
+pip install transformers sentence-transformers
+python -m spacy download en_core_web_sm
+```
+
+Create your project structure:
+```
+interview_agent/
+│
+├── jd_agent.py          # JD parsing & skill extraction
+├── interview_agent.py   # Core interview logic
+├── evaluator.py         # Answer scoring
+├── memory_manager.py    # Context tracking
+├── app.py               # Streamlit UI
+└── config.py            # API keys, settings

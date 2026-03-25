@@ -1,0 +1,16 @@
+{
+  "mAP50": 0.974,
+  "mAP50_95": 0.867,
+  "precision": 0.956,
+  "recall": 0.940,
+  "model_name": "YOLOv8",
+  "dataset": "Plastic Debris",
+  "classes": ["Card", "Metal", "Plastic Bags", "Plastic Bottles", "Plastic Other"],
+  "per_class": {
+    "Card":             {"images": 76,  "instances": 98,  "precision": 0.927, "recall": 0.912, "ap50": 0.956, "ap50_95": 0.836},
+    "Metal":            {"images": 116, "instances": 119, "precision": 0.956, "recall": 0.908, "ap50": 0.973, "ap50_95": 0.819},
+    "Plastic Bags":     {"images": 219, "instances": 234, "precision": 0.989, "recall": 0.987, "ap50": 0.994, "ap50_95": 0.910},
+    "Plastic Bottles":  {"images": 132, "instances": 141, "precision": 0.978, "recall": 0.950, "ap50": 0.977, "ap50_95": 0.929},
+    "Plastic Other":    {"images": 91,  "instances": 156, "precision": 0.930, "recall": 0.941, "ap50": 0.968, "ap50_95": 0.840}
+  }
+}
